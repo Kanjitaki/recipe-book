@@ -125,7 +125,10 @@
     "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=43443",
     "category": "ごはん",
     "tags": "カラフル野菜のこれイチカレー ごはん カレー 野菜",
-    "verified": false
+    "verified": false,
+    "publication_status": "expired",
+    "publication_status_source": "user_report",
+    "publication_status_checked_at": "2026-12-20"
   },
   {
     "id": "44107",
