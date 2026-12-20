@@ -3105,5 +3105,21 @@
     "category": "肉・魚料理",
     "tags": "鮭の甘麹漬け焼き 肉・魚料理",
     "verified": false
+  },
+  {
+    "id": "39475",
+    "title": "水菜とマッシュルームのツナサラダ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=39475",
+    "category": "副菜・おつまみ",
+    "tags": "水菜とマッシュルームのツナサラダ 副菜・おつまみ サラダ",
+    "verified": false
+  },
+  {
+    "id": "39172",
+    "title": "ほうじ茶生チョコ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=39172",
+    "category": "お菓子・デザート",
+    "tags": "ほうじ茶生チョコ お菓子・デザート チョコレート",
+    "verified": false
   }
 ]
