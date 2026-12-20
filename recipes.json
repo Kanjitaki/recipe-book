@@ -1030,5 +1030,69 @@
     "category": "副菜・おつまみ",
     "tags": "明太マカロニポテトのよくばりサラダ 副菜・おつまみ",
     "verified": false
+  },
+  {
+    "id": "44783",
+    "title": "ピーナッツアイスクリームロール",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=44783",
+    "category": "お菓子・デザート",
+    "tags": "ピーナッツアイスクリームロール お菓子・デザート",
+    "verified": true
+  },
+  {
+    "id": "44623",
+    "title": "タラモサラダとアスパラの春巻き",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=44623",
+    "category": "副菜・おつまみ",
+    "tags": "タラモサラダとアスパラの春巻き 副菜・おつまみ",
+    "verified": false
+  },
+  {
+    "id": "44622",
+    "title": "ごちそうキャベツステーキ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=44622",
+    "category": "副菜・おつまみ",
+    "tags": "ごちそうキャベツステーキ 副菜・おつまみ",
+    "verified": true
+  },
+  {
+    "id": "44621",
+    "title": "キャラメルバナナプリン",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=44621",
+    "category": "お菓子・デザート",
+    "tags": "キャラメルバナナプリン お菓子・デザート",
+    "verified": true
+  },
+  {
+    "id": "44620",
+    "title": "キャベツとあさりのパエリア",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=44620",
+    "category": "ごはん",
+    "tags": "キャベツとあさりのパエリア ごはん",
+    "verified": true
+  },
+  {
+    "id": "44485",
+    "title": "桜えびと豆苗の中華風和えそば",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=44485",
+    "category": "麺・パスタ",
+    "tags": "桜えびと豆苗の中華風和えそば 麺・パスタ",
+    "verified": false
+  },
+  {
+    "id": "44484",
+    "title": "しらすとブロッコリーのショートパスタ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=44484",
+    "category": "麺・パスタ",
+    "tags": "しらすとブロッコリーのショートパスタ 麺・パスタ",
+    "verified": true
+  },
+  {
+    "id": "44483",
+    "title": "ハーブチーズサブレ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=44483",
+    "category": "お菓子・デザート",
+    "tags": "ハーブチーズサブレ お菓子・デザート",
+    "verified": false
   }
 ]
