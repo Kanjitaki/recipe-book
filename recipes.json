@@ -4345,5 +4345,45 @@
     "category": "肉・魚料理",
     "tags": "スペイン風ミートボールのトマト煮 肉・魚料理",
     "verified": false
+  },
+  {
+    "id": "42148",
+    "title": "ピンクグレープフルーツビア",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=42148",
+    "category": "飲み物",
+    "tags": "ピンクグレープフルーツビア 飲み物",
+    "verified": false
+  },
+  {
+    "id": "42147",
+    "title": "ハニートマト＆オレンジ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=42147",
+    "category": "飲み物",
+    "tags": "ハニートマト＆オレンジ 飲み物",
+    "verified": false
+  },
+  {
+    "id": "42146",
+    "title": "フローズンホワイト",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=42146",
+    "category": "飲み物",
+    "tags": "フローズンホワイト 飲み物",
+    "verified": false
+  },
+  {
+    "id": "42142",
+    "title": "バージンパクチーモヒート",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=42142",
+    "category": "飲み物",
+    "tags": "バージンパクチーモヒート 飲み物",
+    "verified": false
+  },
+  {
+    "id": "42141",
+    "title": "ミニパンケーキサンド",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=42141",
+    "category": "お菓子・デザート",
+    "tags": "ミニパンケーキサンド お菓子・デザート",
+    "verified": false
   }
 ]
