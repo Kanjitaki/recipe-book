@@ -4385,5 +4385,37 @@
     "category": "お菓子・デザート",
     "tags": "ミニパンケーキサンド お菓子・デザート",
     "verified": false
+  },
+  {
+    "id": "5139",
+    "title": "食パンメロンパン",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=5139",
+    "category": "菓子パン",
+    "tags": "食パンメロンパン 菓子パン",
+    "verified": false
+  },
+  {
+    "id": "5141",
+    "title": "ヨーグルトあんペースト",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=5141",
+    "category": "お菓子・デザート",
+    "tags": "ヨーグルトあんペースト お菓子・デザート",
+    "verified": false
+  },
+  {
+    "id": "5521",
+    "title": "イタリアンたこ焼き",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=5521",
+    "category": "副菜・おつまみ",
+    "tags": "イタリアンたこ焼き 副菜・おつまみ",
+    "verified": false
+  },
+  {
+    "id": "5138",
+    "title": "スティックラスク（シュガーバター・のり塩）",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=5138",
+    "category": "お菓子・デザート",
+    "tags": "スティックラスク（シュガーバター・のり塩） お菓子・デザート",
+    "verified": false
   }
 ]
