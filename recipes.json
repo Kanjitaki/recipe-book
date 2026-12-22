@@ -5169,5 +5169,21 @@
     "category": "サンドイッチ",
     "tags": "生ハムとグリルトマトのパンコントマテ サンドイッチ",
     "verified": false
+  },
+  {
+    "id": "45512",
+    "title": "ベーコンエッグマフィン",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=45512",
+    "category": "副菜・おつまみ",
+    "tags": "ベーコンエッグマフィン 副菜・おつまみ",
+    "verified": false
+  },
+  {
+    "id": "43663",
+    "title": "春野菜の米粉フリット",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=43663",
+    "category": "副菜・おつまみ",
+    "tags": "春野菜の米粉フリット 副菜・おつまみ",
+    "verified": false
   }
 ]
