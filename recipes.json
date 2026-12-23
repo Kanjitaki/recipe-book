@@ -5441,5 +5441,45 @@
     "category": "肉・魚料理",
     "tags": "ジューシーメンチカツ～赤ワインデミソース～ 肉・魚料理",
     "verified": false
+  },
+  {
+    "id": "1920",
+    "title": "明太トロロの和風パスタ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=1920",
+    "category": "麺・パスタ",
+    "tags": "明太トロロの和風パスタ 麺・パスタ",
+    "verified": false
+  },
+  {
+    "id": "2527",
+    "title": "クラムチャウダー",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=2527",
+    "category": "汁物・鍋",
+    "tags": "クラムチャウダー 汁物・鍋",
+    "verified": false
+  },
+  {
+    "id": "2785",
+    "title": "さつま芋と豆腐の豆乳ポタージュ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=2785",
+    "category": "汁物・鍋",
+    "tags": "さつま芋と豆腐の豆乳ポタージュ 汁物・鍋",
+    "verified": false
+  },
+  {
+    "id": "5347",
+    "title": "甘酒グリーンスムージー",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=5347",
+    "category": "飲み物",
+    "tags": "甘酒グリーンスムージー 飲み物",
+    "verified": false
+  },
+  {
+    "id": "39487",
+    "title": "ベビーリーフとパイナップルのグリーンスムージー",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=39487",
+    "category": "飲み物",
+    "tags": "ベビーリーフとパイナップルのグリーンスムージー 飲み物",
+    "verified": false
   }
 ]
