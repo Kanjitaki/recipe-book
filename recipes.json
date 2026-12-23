@@ -5233,5 +5233,37 @@
     "category": "肉・魚料理",
     "tags": "ビーフストロガノフ 肉・魚料理",
     "verified": false
+  },
+  {
+    "id": "43827",
+    "title": "タコスサラダボウル",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=43827",
+    "category": "副菜・おつまみ",
+    "tags": "タコスサラダボウル 副菜・おつまみ",
+    "verified": false
+  },
+  {
+    "id": "4968",
+    "title": "ビューティータコライス",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=4968",
+    "category": "ごはん",
+    "tags": "ビューティータコライス ごはん",
+    "verified": false
+  },
+  {
+    "id": "4754",
+    "title": "シーフード南蛮",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=4754",
+    "category": "肉・魚料理",
+    "tags": "シーフード南蛮 肉・魚料理",
+    "verified": false
+  },
+  {
+    "id": "42073",
+    "title": "焼きタコライス",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=42073",
+    "category": "ごはん",
+    "tags": "焼きタコライス ごはん",
+    "verified": false
   }
 ]
