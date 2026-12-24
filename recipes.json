@@ -5585,5 +5585,21 @@
     "category": "惣菜パン",
     "tags": "食パンピロシキ 惣菜パン",
     "verified": false
+  },
+  {
+    "id": "5136",
+    "title": "プリンアラモードトースト",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=5136",
+    "category": "菓子パン",
+    "tags": "プリンアラモードトースト 菓子パン",
+    "verified": false
+  },
+  {
+    "id": "41270",
+    "title": "BLTEサンド",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=41270",
+    "category": "サンドイッチ",
+    "tags": "BLTEサンド サンドイッチ",
+    "verified": false
   }
 ]
