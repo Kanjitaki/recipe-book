@@ -5793,5 +5793,29 @@
     "category": "その他",
     "tags": "ごぼうと豆腐のポタージュ その他",
     "verified": false
+  },
+  {
+    "id": "2795",
+    "title": "さつまいものそぼろ煮",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=2795",
+    "category": "副菜・おつまみ",
+    "tags": "さつまいものそぼろ煮 副菜・おつまみ さつま芋",
+    "verified": false
+  },
+  {
+    "id": "44038",
+    "title": "鯖と秋野菜の吹き寄せ揚げ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=44038",
+    "category": "肉・魚料理",
+    "tags": "鯖と秋野菜の吹き寄せ揚げ 肉・魚料理 さつま芋",
+    "verified": false
+  },
+  {
+    "id": "3566",
+    "title": "さつま芋の炊き込みごはん",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=3566",
+    "category": "ごはん",
+    "tags": "さつま芋の炊き込みごはん ごはん さつま芋",
+    "verified": false
   }
 ]
