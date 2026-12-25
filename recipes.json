@@ -5897,5 +5897,37 @@
     "category": "副菜・おつまみ",
     "tags": "エリンギサラダ 副菜・おつまみ きのこ",
     "verified": false
+  },
+  {
+    "id": "4993",
+    "title": "厚揚げを使ったカラフルマリネ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=4993",
+    "category": "副菜・おつまみ",
+    "tags": "厚揚げを使ったカラフルマリネ 副菜・おつまみ 豆腐・大豆",
+    "verified": false
+  },
+  {
+    "id": "39279",
+    "title": "豆腐とクリームチーズのディップ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=39279",
+    "category": "副菜・おつまみ",
+    "tags": "豆腐とクリームチーズのディップ 副菜・おつまみ 豆腐・大豆",
+    "verified": false
+  },
+  {
+    "id": "2459",
+    "title": "豆腐とモロヘイヤのヘルシーシュウマイ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=2459",
+    "category": "肉・魚料理",
+    "tags": "豆腐とモロヘイヤのヘルシーシュウマイ 肉・魚料理 豆腐・大豆",
+    "verified": false
+  },
+  {
+    "id": "5626",
+    "title": "豆乳ごま純豆腐チゲ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=5626",
+    "category": "汁物・鍋",
+    "tags": "豆乳ごま純豆腐チゲ 汁物・鍋 豆腐・大豆",
+    "verified": false
   }
 ]
