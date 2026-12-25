@@ -5753,5 +5753,45 @@
     "category": "肉・魚料理",
     "tags": "秋鮭と根菜のグリル～みそマスタードソース～ 肉・魚料理",
     "verified": false
+  },
+  {
+    "id": "8477",
+    "title": "里芋の明太マヨ和え",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=8477",
+    "category": "副菜・おつまみ",
+    "tags": "里芋の明太マヨ和え 副菜・おつまみ",
+    "verified": false
+  },
+  {
+    "id": "39280",
+    "title": "ごぼうのポタージュ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=39280",
+    "category": "その他",
+    "tags": "ごぼうのポタージュ その他",
+    "verified": false
+  },
+  {
+    "id": "2510",
+    "title": "ごぼうとひじきのわかめサラダ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=2510",
+    "category": "副菜・おつまみ",
+    "tags": "ごぼうとひじきのわかめサラダ 副菜・おつまみ",
+    "verified": false
+  },
+  {
+    "id": "2487",
+    "title": "牛肉とごぼうの炒め煮",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=2487",
+    "category": "肉・魚料理",
+    "tags": "牛肉とごぼうの炒め煮 肉・魚料理",
+    "verified": false
+  },
+  {
+    "id": "2565",
+    "title": "ごぼうと豆腐のポタージュ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=2565",
+    "category": "その他",
+    "tags": "ごぼうと豆腐のポタージュ その他",
+    "verified": false
   }
 ]
