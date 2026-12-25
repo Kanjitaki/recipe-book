@@ -5929,5 +5929,45 @@
     "category": "汁物・鍋",
     "tags": "豆乳ごま純豆腐チゲ 汁物・鍋 豆腐・大豆",
     "verified": false
+  },
+  {
+    "id": "2822",
+    "title": "厚揚げとピーマンのピリ辛炒め",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=2822",
+    "category": "肉・魚料理",
+    "tags": "厚揚げとピーマンのピリ辛炒め 肉・魚料理",
+    "verified": false
+  },
+  {
+    "id": "6741",
+    "title": "鶏そぼろと納豆の和風パスタ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=6741",
+    "category": "麺・パスタ",
+    "tags": "鶏そぼろと納豆の和風パスタ 麺・パスタ",
+    "verified": false
+  },
+  {
+    "id": "8483",
+    "title": "お揚げとねぎのきつね丼",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=8483",
+    "category": "ごはん",
+    "tags": "お揚げとねぎのきつね丼 ごはん",
+    "verified": false
+  },
+  {
+    "id": "2462",
+    "title": "うなぎの混ぜご飯",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=2462",
+    "category": "ごはん",
+    "tags": "うなぎの混ぜご飯 ごはん",
+    "verified": false
+  },
+  {
+    "id": "1722",
+    "title": "筍ごはん",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=1722",
+    "category": "ごはん",
+    "tags": "筍ごはん ごはん",
+    "verified": false
   }
 ]
