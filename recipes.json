@@ -6345,5 +6345,21 @@
     "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=2906",
     "tags": "あさりとねぎのにんにく蒸し 肉・魚料理",
     "verified": false
+  },
+  {
+    "id": "6122",
+    "title": "わかめとキムチのスープ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=6122",
+    "category": "汁物・鍋",
+    "tags": "わかめとキムチのスープ 汁物・鍋",
+    "verified": false
+  },
+  {
+    "id": "6121",
+    "title": "鶏ささみのキャベツ巻き",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=6121",
+    "category": "副菜・おつまみ",
+    "tags": "鶏ささみのキャベツ巻き 副菜・おつまみ",
+    "verified": false
   }
 ]
