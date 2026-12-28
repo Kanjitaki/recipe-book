@@ -6729,5 +6729,29 @@
     "category": "お菓子・デザート",
     "tags": "モカドリップケーキ お菓子・デザート",
     "verified": false
+  },
+  {
+    "id": "43264",
+    "title": "かぼちゃもち",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=43264",
+    "category": "副菜・おつまみ",
+    "tags": "かぼちゃもち 副菜・おつまみ",
+    "verified": false
+  },
+  {
+    "id": "45402",
+    "title": "明太もちチーズ巻き",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=45402",
+    "category": "副菜・おつまみ",
+    "tags": "明太もちチーズ巻き 副菜・おつまみ",
+    "verified": false
+  },
+  {
+    "id": "39411",
+    "title": "ごまあん入り白玉団子",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=39411",
+    "category": "お菓子・デザート",
+    "tags": "ごまあん入り白玉団子 お菓子・デザート",
+    "verified": false
   }
 ]
