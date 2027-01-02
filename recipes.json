@@ -7169,5 +7169,37 @@
     "category": "汁物・鍋",
     "tags": "たっぷりきのこ汁 汁物・鍋 きのこ",
     "verified": false
+  },
+  {
+    "id": "5074",
+    "title": "チョコレートテリーヌ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=5074",
+    "category": "お菓子・デザート",
+    "tags": "チョコレートテリーヌ お菓子・デザート",
+    "verified": false
+  },
+  {
+    "id": "41416",
+    "title": "焼きねぎのマリネ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=41416",
+    "category": "副菜・おつまみ",
+    "tags": "焼きねぎのマリネ 副菜・おつまみ",
+    "verified": false
+  },
+  {
+    "id": "40425",
+    "title": "紫キャベツのクミンマリネ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=40425",
+    "category": "副菜・おつまみ",
+    "tags": "紫キャベツのクミンマリネ 副菜・おつまみ",
+    "verified": false
+  },
+  {
+    "id": "43833",
+    "title": "牛肉となすのマスタードマリネ",
+    "url": "https://www.abc-cooking.co.jp/plus/recipe/detail/?id=43833",
+    "category": "肉・魚料理",
+    "tags": "牛肉となすのマスタードマリネ 肉・魚料理",
+    "verified": false
   }
 ]
